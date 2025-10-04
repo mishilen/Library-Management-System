@@ -76,7 +76,7 @@ void databaseProcessing(int size, int fine){
         cout<<"To view: \n1. Fine \n2. Delay status\n";
         options(issued, fine, database[i][0]);
     }
-    cout<<"List of all the students entered:\nNo, Student, Book Title, Days Issued, Fine\n";
+    cout<<"List of all the students entered:\nNo., Student, Book Title, Days Issued, Fine\n";
 
     for(int i=0; i<size; i++){
         cout<<i+1<<", "<<database[i][0]<<", "<<database[i][1]<<", "<<database[i][2]<<", ";
