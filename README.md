@@ -1,11 +1,12 @@
 # 📚 Library Management System (C++)
 
-A lightweight **C++** program for managing library records, calculating fines, and checking overdue returns.  
+## Description
+A lightweight **C++** program for managing library records, calculating fines, and checking overdue returns. It is a simply coded program that makes a database the size of input. Provides two functionalites.
 Demonstrates use of **functions**, **arrays**, and **control flow** in C++.
 
 ---
 
-## ⚙️ Features
+### ⚙️ Features
 - 📁 **Two Modes:**
   - `1️⃣ Database Mode` Enter multiple student records and view fines/delays.  
   - `2️⃣ Fine Check Mode` Quickly calculate fine for one entry.  
@@ -17,7 +18,7 @@ Demonstrates use of **functions**, **arrays**, and **control flow** in C++.
 
 ---
 
-## 🧠 Core Functions
+### 🧠 Core Functions
 | Function | Description |
 |-----------|-------------|
 | `main()` | Handles user menu and input. |
